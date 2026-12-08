@@ -16,6 +16,7 @@ DSA in C++ — A collection of Data Structures and Algorithms problems solved in
 | [0015-3sum](https://github.com/khushaldhakate/DSA-in-C-/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/khushaldhakate/DSA-in-C-/tree/master/0016-3sum-closest) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/khushaldhakate/DSA-in-C-/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0042-trapping-rain-water](https://github.com/khushaldhakate/DSA-in-C-/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/khushaldhakate/DSA-in-C-/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/khushaldhakate/DSA-in-C-/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/khushaldhakate/DSA-in-C-/tree/master/0057-insert-interval) |
@@ -50,6 +51,7 @@ DSA in C++ — A collection of Data Structures and Algorithms problems solved in
 | [0015-3sum](https://github.com/khushaldhakate/DSA-in-C-/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/khushaldhakate/DSA-in-C-/tree/master/0016-3sum-closest) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/khushaldhakate/DSA-in-C-/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0042-trapping-rain-water](https://github.com/khushaldhakate/DSA-in-C-/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/khushaldhakate/DSA-in-C-/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/khushaldhakate/DSA-in-C-/tree/master/0088-merge-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/khushaldhakate/DSA-in-C-/tree/master/0141-linked-list-cycle) |
@@ -136,6 +138,7 @@ DSA in C++ — A collection of Data Structures and Algorithms problems solved in
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/khushaldhakate/DSA-in-C-/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/khushaldhakate/DSA-in-C-/tree/master/0053-maximum-subarray) |
 | [0152-maximum-product-subarray](https://github.com/khushaldhakate/DSA-in-C-/tree/master/0152-maximum-product-subarray) |
 | [0392-is-subsequence](https://github.com/khushaldhakate/DSA-in-C-/tree/master/0392-is-subsequence) |
@@ -157,9 +160,14 @@ DSA in C++ — A collection of Data Structures and Algorithms problems solved in
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/khushaldhakate/DSA-in-C-/tree/master/0020-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/khushaldhakate/DSA-in-C-/tree/master/0042-trapping-rain-water) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/khushaldhakate/DSA-in-C-/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Bracket Sequences
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/khushaldhakate/DSA-in-C-/tree/master/0020-valid-parentheses) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/khushaldhakate/DSA-in-C-/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
